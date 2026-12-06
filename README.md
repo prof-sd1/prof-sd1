@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+EdTech+platforms+that+scale+%F0%9F%9A%80;Full+Stack+%7C+Cloud+%7C+Data+%7C+AI;Software+Developer+%40+Chereka+Tech+%F0%9F%87%AA%F0%9F%87%B9;Addis+Ababa%2C+Ethiopia+%F0%9F%8C%8D)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+EdTech+platforms+that+scale+%F0%9F%9A%80;Full+Stack+%7C+Cloud+%7C+Data+%7C+AI;Software+Developer+%40+Chereka+Tech+%F0%9F%87%AA%F0%9F%87%B9;Addis+Ababa%2C+Ethiopia+%F0%9F%8C%8D)](https://github.com/prof-sd1)
 
 </div>
 
@@ -135,7 +135,7 @@ status     : Open to impactful collaborations
 
 ---
 
-## `$ curl https://github-profile-summary-cards/prof-sd1`
+## `$ cat github_profile_cards`
 
 <div align="center">
 
@@ -166,7 +166,7 @@ status     : Open to impactful collaborations
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/prof-sd1/prof-sd1/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
+<img src="https://raw.githubusercontent.com/prof-sd1/prof-sd1/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="95%" />
 
 </div>
 
