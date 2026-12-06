@@ -1,133 +1,93 @@
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:0d1117,100:161b22&height=200&section=header&text=Samuel%20Dagne&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Data%20Analyst%20%E2%80%A2%20AI%20Enthusiast&descAlignY=58&descSize=16&descColor=8b949e&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:172554,100:0e7490&height=180&section=header&text=Samuel%20Dagne&fontSize=48&fontColor=ffffff&desc=Software%20Developer%20%7C%20Data%20Analyst&descSize=17&descAlignY=75" width="100%" alt="Samuel Dagne — Software Developer and Data Analyst"/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Engineering+software+with+purpose;Full-stack+development+%26+applied+AI;Building+from+Ethiopia)](https://github.com/prof-sd1)
+
+[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-0284c7?style=for-the-badge&logo=vercel&logoColor=white)](https://samueldagne.me)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/samueldagne)
 
 </div>
+
+## About me
+
+I'm a software developer and data analyst at **Chereka Tech**, based in Ethiopia. I enjoy turning practical problems into reliable software, with a particular interest in education, artificial intelligence and data-driven systems.
+
+- **Building:** full-stack applications and AI-powered educational tools.
+- **Exploring:** backend architecture, cloud infrastructure and application security.
+- **Open to:** meaningful collaborations and opportunities to build useful technology.
+
+## Featured work
+
+### ASTU Study Companion
+
+[![Repository](https://img.shields.io/badge/View_source_code-181717?style=for-the-badge&logo=github)](https://github.com/prof-sd1/astu-study-companion)
+
+A retrieval-augmented generation (RAG) study workspace that turns lecture PDFs into searchable knowledge and source-grounded AI explanations.
+
+| Capability | Implementation |
+| --- | --- |
+| Document intelligence | PDF ingestion, embeddings and semantic retrieval |
+| AI assistant | Gemini-powered answers with source references |
+| Access control | Authentication, private documents and admin roles |
+| Study workspace | Document management and persistent Q&A history |
+
+**Built with**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/Neon_PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-0f766e?style=flat-square)
+![Better Auth](https://img.shields.io/badge/Better_Auth-181717?style=flat-square)
+![Drizzle](https://img.shields.io/badge/Drizzle-202020?style=flat-square&logo=drizzle)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss)
+
+### Other areas of work
+
+| Area | Focus |
+| --- | --- |
+| School management | Student records, reporting and institutional analytics |
+| Learning management | Course delivery and automation |
+| Data analytics | Interactive dashboards and educational insights |
+| DevOps | Containerized development and delivery |
+
+[Browse my public repositories](https://github.com/prof-sd1?tab=repositories)
+
+## Engineering toolkit
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,cpp&perline=6" alt="JavaScript, TypeScript, Python, Java, PHP, C++"/>
+
+**Application development**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,tailwind,bootstrap&perline=7" alt="React, Next.js, Node.js, Express, Laravel, Tailwind, Bootstrap"/>
+
+**Data and infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,docker,linux,nginx&perline=7" alt="PostgreSQL, MySQL, MongoDB, SQLite, Docker, Linux, Nginx"/>
+
+**Cloud and developer tools**
+
+<img src="https://skillicons.dev/icons?i=aws,azure,git,githubactions,vscode,figma&perline=6" alt="AWS, Azure, Git, GitHub Actions, VS Code, Figma"/>
+
+## GitHub activity
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+EdTech+platforms+that+scale+%F0%9F%9A%80;Full+Stack+%7C+Cloud+%7C+Data+%7C+AI;Software+Developer+%40+Chereka+Tech+%F0%9F%87%AA%F0%9F%87%B9;Ethiopia+%F0%9F%8C%8D)](https://github.com/prof-sd1)
+<img src="https://github-readme-stats.vercel.app/api?username=prof-sd1&show_icons=true&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8" width="48%" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prof-sd1&layout=compact&theme=github_dark&hide_border=true&title_color=38bdf8" width="48%" alt="Repository language distribution"/>
+
+<img src="https://streak-stats.demolab.com?user=prof-sd1&theme=github-dark-blue&hide_border=true" width="75%" alt="Contribution streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prof-sd1&theme=github-compact&hide_border=true&color=38bdf8&line=0284c7&area=true" width="100%" alt="Contribution activity graph"/>
+
+<img src="https://raw.githubusercontent.com/prof-sd1/prof-sd1/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
----
-
-## `$ whoami`
-
-I'm **Samuel Dagne**, a software developer and data analyst at **Chereka Tech**, based in Ethiopia. I build full-stack applications, educational technology, AI-powered learning tools and analytics systems.
-
-My interests include backend architecture, cloud infrastructure, automation and application security.
-
-[Portfolio](https://samueldagne.me) · [LinkedIn](https://linkedin.com/in/samueldagne) · [Repositories](https://github.com/prof-sd1?tab=repositories)
-
-> *Code with purpose. Build with impact.*
-
----
-
-## `$ ls projects/`
-
-### [ASTU Study Companion](https://github.com/prof-sd1/astu-study-companion)
-
-An AI-powered study workspace that helps students learn from lecture PDFs using retrieval-augmented generation (RAG).
-
-- PDF ingestion, semantic search and source-grounded AI answers.
-- Authentication, private document ownership and role-based administration.
-- Persistent study history.
-
-**Stack:** Next.js · JavaScript · Tailwind CSS · Gemini · Neon PostgreSQL · pgvector · Better Auth · Drizzle ORM
-
-[Explore repository](https://github.com/prof-sd1/astu-study-companion)
-
-### Other projects and interests
-
-| Project | Focus | Stack |
-| --- | --- | --- |
-| Chereka School System | School management and reporting | Laravel, MySQL, Docker |
-| EduTrack LMS | Course delivery and student performance | Node.js, React, MongoDB |
-| Data Insights Dashboard | Educational data visualization | Python, Pandas, Plotly, Streamlit |
-| Docker Pipelines | Containerized development and delivery | Docker, GitHub Actions |
-
-Public repository and deployment links for these additional projects are not listed here.
-
----
-
-## `$ ls -la skills/`
-
-### Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,php,cpp&perline=6" />
-</p>
-
-### Frameworks & Libraries
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,tailwind,bootstrap&perline=7" />
-</p>
-
-### Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&perline=4" />
-</p>
-
-### Cloud, DevOps & Tooling
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,git,linux,nginx&perline=7" />
-</p>
-
-### Design & Productivity
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,vscode,notion,ps,ai&perline=5" />
-</p>
-
----
-
-## `$ git log --stat`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=prof-sd1&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&border_radius=10" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prof-sd1&layout=compact&theme=github_dark&hide_border=true&langs_count=8&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&border_radius=10" width="48%" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=prof-sd1&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&background=0d1117&ring=58a6ff&fire=ff7b54&currStreakLabel=8b949e" width="65%" />
-
-</div>
-
----
-
-## `$ cat contribution_graph.svg`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prof-sd1&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb" width="95%"/>
-
-</div>
-
----
-
-## `$ cat trophies.txt`
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=prof-sd1&theme=onedark&no-frame=true&row=1&column=7&margin-w=8&margin-h=8" width="96%" />
-
-</div>
-
-
----
-
-## `$ ./snake_animation.sh`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/prof-sd1/prof-sd1/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="95%" />
-
-</div>
-
----
-
-## `$ open --social`
+## Let's connect
 
 <div align="center">
 
@@ -138,19 +98,12 @@ Public repository and deployment links for these additional projects are not lis
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=ffffff&labelColor=0d1117)](https://samueldagne.me)
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1117)](https://github.com/prof-sd1)
 
-<br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=prof-sd1&label=Profile+Views&color=0d1117&style=flat-square&labelColor=161b22)
-![Followers](https://img.shields.io/github/followers/prof-sd1?label=Followers&style=flat-square&color=0d1117&labelColor=161b22&logo=github&logoColor=58a6ff)
 
-</div>
+![Profile views](https://komarev.com/ghpvc/?username=prof-sd1&color=0284c7&style=flat-square)
 
----
+**Build with purpose. Learn continuously. Make an impact.**
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,100:0a0a0a&height=100&section=footer" width="100%"/>
-
-<sub>Always building. Always learning. Always improving.</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e7490,50:172554,100:0d1117&height=12&section=footer" width="100%" alt=""/>
 
 </div>
