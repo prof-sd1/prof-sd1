@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:0d1117,100:161b22&height=200&section=header&text=Samuel%20Dagne&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20Data%20Analyst&descAlignY=58&descSize=16&descColor=8b949e&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:0d1117,100:161b22&height=200&section=header&text=Samuel%20Dagne&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Data%20Analyst%20%E2%80%A2%20AI%20Enthusiast&descAlignY=58&descSize=16&descColor=8b949e&animation=fadeIn" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+EdTech+platforms+that+scale+%F0%9F%9A%80;Full+Stack+%7C+Cloud+%7C+Data+%7C+AI;Software+Developer+%40+Chereka+Tech+%F0%9F%87%AA%F0%9F%87%B9;Addis+Ababa%2C+Ethiopia+%F0%9F%8C%8D)](https://github.com/prof-sd1)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+EdTech+platforms+that+scale+%F0%9F%9A%80;Full+Stack+%7C+Cloud+%7C+Data+%7C+AI;Software+Developer+%40+Chereka+Tech+%F0%9F%87%AA%F0%9F%87%B9;Ethiopia+%F0%9F%8C%8D)](https://github.com/prof-sd1)
 
 </div>
 
@@ -15,30 +15,40 @@
 
 ## `$ whoami`
 
-```yaml
-name       : Samuel Dagne
-role       : Software Developer & Data Analyst
-company    : Chereka Tech
-location   : Addis Ababa, Ethiopia 🇪🇹
-focus      : EdTech Platforms · Analytics Systems · Automation Tools
-contact    : samueldagne26@gmail.com
-portfolio  : https://samueldagne.me
-status     : Open to impactful collaborations
-```
+I'm **Samuel Dagne**, a software developer and data analyst at **Chereka Tech**, based in Ethiopia. I build full-stack applications, educational technology, AI-powered learning tools and analytics systems.
 
-> *"Code with purpose. Build with impact."*
+My interests include backend architecture, cloud infrastructure, automation and application security.
 
+[Portfolio](https://samueldagne.me) · [LinkedIn](https://linkedin.com/in/samueldagne) · [Repositories](https://github.com/prof-sd1?tab=repositories)
+
+> *Code with purpose. Build with impact.*
 
 ---
 
-## `$ cat active_projects.md`
+## `$ ls projects/`
 
-```
- [IN PROGRESS]  Chereka School System  →  Analytics & reporting modules
- [IN PROGRESS]  EduTrack LMS           →  Course automation features
- [EXPLORING]    AI Learning Assistants →  Personalized student support
- [DEPLOYING]    Docker Pipelines       →  Containerized delivery infra
-```
+### [ASTU Study Companion](https://github.com/prof-sd1/astu-study-companion)
+
+An AI-powered study workspace that helps students learn from lecture PDFs using retrieval-augmented generation (RAG).
+
+- PDF ingestion, semantic search and source-grounded AI answers.
+- Authentication, private document ownership and role-based administration.
+- Persistent study history.
+
+**Stack:** Next.js · JavaScript · Tailwind CSS · Gemini · Neon PostgreSQL · pgvector · Better Auth · Drizzle ORM
+
+[Explore repository](https://github.com/prof-sd1/astu-study-companion)
+
+### Other projects and interests
+
+| Project | Focus | Stack |
+| --- | --- | --- |
+| Chereka School System | School management and reporting | Laravel, MySQL, Docker |
+| EduTrack LMS | Course delivery and student performance | Node.js, React, MongoDB |
+| Data Insights Dashboard | Educational data visualization | Python, Pandas, Plotly, Streamlit |
+| Docker Pipelines | Containerized development and delivery | Docker, GitHub Actions |
+
+Public repository and deployment links for these additional projects are not listed here.
 
 ---
 
@@ -71,45 +81,6 @@ status     : Open to impactful collaborations
 
 ---
 
-## `$ cat projects/featured.json`
-
-```json
-[
-  {
-    "name": "Chereka School System",
-    "icon": "🏫",
-    "description": "Full-featured school management platform for student records, attendance, grading, and reporting at scale.",
-    "stack": ["Laravel", "MySQL", "Bootstrap", "Docker"],
-    "status": "Production"
-  },
-  {
-    "name": "EduTrack LMS",
-    "icon": "📘",
-    "description": "Scalable learning management system for course delivery and student performance tracking.",
-    "stack": ["Node.js", "React", "MongoDB"],
-    "status": "Active Development"
-  },
-  {
-    "name": "Data Insights Dashboard",
-    "icon": "📊",
-    "description": "Interactive analytics dashboard for visualizing educational data and institutional performance metrics.",
-    "stack": ["Python", "Pandas", "Plotly", "Streamlit"],
-    "status": "Deployed"
-  },
-  {
-    "name": "AI Study Helper",
-    "icon": "🤖",
-    "description": "AI-powered assistant for answering student questions and generating personalized learning summaries.",
-    "stack": ["Python", "OpenAI API", "FastAPI"],
-    "status": "Beta"
-  }
-]
-```
-
-> 📌 *Repositories being prepared — watch this space.*
-
----
-
 ## `$ git log --stat`
 
 <div align="center">
@@ -130,22 +101,6 @@ status     : Open to impactful collaborations
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=prof-sd1&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb" width="95%"/>
-
-</div>
-
----
-
-## `$ cat github_profile_cards`
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prof-sd1&theme=github_dark" width="95%" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prof-sd1&theme=github_dark" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=prof-sd1&theme=github_dark" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=prof-sd1&theme=github_dark&utcOffset=3" width="32%" />
 
 </div>
 
