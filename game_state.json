@@ -2,7 +2,7 @@
   "version": 1,
   "game": {
     "board": [
-      null,
+      "X",
       null,
       null,
       null,
@@ -13,13 +13,33 @@
       null
     ],
     "players": {
-      "X": null,
+      "X": "prof-sd1",
       "O": null
     },
-    "current_turn": "X",
+    "current_turn": "O",
     "status": "in_progress",
     "winner": null
   },
   "leaderboard": {},
-  "turn_history": []
+  "turn_history": [
+    {
+      "timestamp": "2026-12-16T13:08:48Z",
+      "player": "prof-sd1",
+      "move": "A1",
+      "accepted": true,
+      "message": "prof-sd1 placed X at A1.",
+      "symbol": "X",
+      "board": [
+        "X",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ]
 }
