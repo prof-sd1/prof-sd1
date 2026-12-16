@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Samuel Dagne — Software engineering student</title>
+  <desc id="desc">Backend systems, AI applications and developer tools. ByteNile.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#23383C" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="328" rx="18"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="328" rx="18" fill="#0D171B" stroke="#293B40" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <path d="M826 0H1200V330H826Z" fill="#122329"/>
+    <path d="M826 0H1200V330H826Z" fill="url(#grid)"/>
+    <path d="M826 0V330" fill="none" stroke="#293B40"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M864 257H904Q932 257 951 238L1088 101Q1104 85 1127 85H1170" stroke="#274D49" stroke-width="2"/>
+      <path d="M864 225H899Q922 225 939 208L1077 70Q1092 55 1115 55H1170" stroke="#274D49" stroke-width="2"/>
+      <path d="M864 289H920Q946 289 964 271L1102 133Q1118 117 1140 117H1170" stroke="#274D49" stroke-width="2"/>
+      <path d="M909 121L863 165L909 209M1104 121L1150 165L1104 209" stroke="#65D2B2" stroke-width="5"/>
+      <path d="M952 202V128H980L1034 202H1062V128" stroke="#F1F5F2" stroke-width="8"/>
+      <path d="M976 128L1031 202" stroke="#65D2B2" stroke-width="2"/>
+      <circle cx="864" cy="257" r="4" fill="#65D2B2" stroke="none"/>
+      <circle cx="1170" cy="85" r="4" fill="#65D2B2" stroke="none"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="52" y="62" font-size="16" font-weight="700" letter-spacing="2.3" fill="#65D2B2">ADAMA SCIENCE &amp; TECHNOLOGY UNIVERSITY</text>
+    <text x="48" y="151" font-size="74" font-weight="700" letter-spacing="-2.8" fill="#F1F5F2">Samuel Dagne</text>
+    <text x="52" y="197" font-size="25" font-weight="400" fill="#B1C0BE">Software engineering student</text>
+    <path d="M52 224H769" stroke="#293B40" stroke-width="1"/>
+    <text x="52" y="266" font-size="19" fill="#F1F5F2">Backend systems</text>
+    <circle cx="235" cy="259" r="3" fill="#65D2B2"/>
+    <text x="253" y="266" font-size="19" fill="#F1F5F2">AI applications</text>
+    <circle cx="410" cy="259" r="3" fill="#65D2B2"/>
+    <text x="428" y="266" font-size="19" fill="#F1F5F2">Developer tools</text>
+    <text x="1008" y="284" text-anchor="middle" font-size="21" font-weight="700" letter-spacing="1.6" fill="#F1F5F2">ByteNile</text>
+  </g>
+</svg>
