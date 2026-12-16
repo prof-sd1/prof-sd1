@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="title">
+<title id="title">ASTU Study Companion retrieval-augmented generation pipeline</title>
+<rect x="1" y="1" width="1198" height="188" rx="16" fill="#0D171B" stroke="#293B40" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="30" y="36" font-size="14" font-weight="bold" letter-spacing="1.8" fill="#65D2B2">LECTURE INDEXING</text>
+  <text x="635" y="36" font-size="14" font-weight="bold" letter-spacing="1.8" fill="#65D2B2">QUESTION ANSWERING</text>
+  <path d="M600 20V166" stroke="#293B40" stroke-dasharray="5 5"/>
+  <rect x="30" y="55" width="247" height="100" rx="10" fill="#122329" stroke="#293B40"/><text x="47" y="93" font-size="22" font-weight="700" fill="#F1F5F2">Lecture PDFs</text><text x="47" y="124" font-size="17" fill="#B1C0BE">Extract &amp; chunk</text><rect x="318" y="55" width="247" height="100" rx="10" fill="#122329" stroke="#293B40"/><text x="335" y="93" font-size="22" font-weight="700" fill="#F1F5F2">Vector index</text><text x="335" y="124" font-size="17" fill="#B1C0BE">Gemini + pgvector</text><rect x="635" y="55" width="247" height="100" rx="10" fill="#122329" stroke="#293B40"/><text x="652" y="93" font-size="22" font-weight="700" fill="#F1F5F2">Retrieve passages</text><text x="652" y="124" font-size="17" fill="#B1C0BE">Student question</text><rect x="923" y="55" width="247" height="100" rx="10" fill="#122329" stroke="#293B40"/><text x="940" y="93" font-size="22" font-weight="700" fill="#F1F5F2">Cited answer</text><text x="940" y="124" font-size="17" fill="#B1C0BE">Gemini generation</text>
+  <path d="M279 105H316M305 96L316 105L305 114M884 105H921M910 96L921 105L910 114" fill="none" stroke="#65D2B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

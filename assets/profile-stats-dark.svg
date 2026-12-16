@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="162" viewBox="0 0 1200 162" role="img" aria-labelledby="title">
+<title id="title">59 public repositories, 35 non-fork public repositories, 18 stars across non-fork public repositories</title>
+<rect x="1" y="1" width="1198" height="160" rx="16" fill="#0D171B" stroke="#293B40" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M400 27V135M800 27V135" stroke="#293B40"/>
+<path d="M42 27H83M442 27H483M842 27H883" stroke="#65D2B2" stroke-width="4" stroke-linecap="round"/>
+<text x="42" y="85" font-size="52" font-weight="700" fill="#F1F5F2">59</text>
+<text x="42" y="119" font-size="19" fill="#B1C0BE">Public repositories</text>
+<text x="442" y="85" font-size="52" font-weight="700" fill="#F1F5F2">35</text>
+<text x="442" y="119" font-size="19" fill="#B1C0BE">Non-fork repositories</text>
+<text x="842" y="85" font-size="52" font-weight="700" fill="#F1F5F2">18</text>
+<text x="842" y="119" font-size="19" fill="#B1C0BE">Stars on non-fork repos</text>
+</g></svg>
