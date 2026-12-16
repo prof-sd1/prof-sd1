@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "game": {
+    "board": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "players": {
+      "X": null,
+      "O": null
+    },
+    "current_turn": "X",
+    "status": "in_progress",
+    "winner": null
+  },
+  "leaderboard": {},
+  "turn_history": []
+}
