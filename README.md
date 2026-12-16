@@ -44,36 +44,3 @@ Currently learning more about system design, Java web development and secure sof
 My space for exploring software engineering, sharing what I learn, and building technology-driven projects.
 
 **[Follow ByteNile →](https://t.me/bytenile)**
-
-<details>
-<summary>Play Tic-Tac-Toe with me on GitHub</summary>
-
-<!-- GAME_START -->
-## Issue-powered Tic-Tac-Toe
-
-```text
-+---+---+---+
-| X | . | . |
-+---+---+---+
-| . | . | . |
-+---+---+---+
-| . | . | . |
-+---+---+---+
-```
-
-**Turn:** O
-Choose an empty cell:
-[A2](https://github.com/prof-sd1/prof-sd1/issues/new?title=move%3AA2) | [A3](https://github.com/prof-sd1/prof-sd1/issues/new?title=move%3AA3) | [B1](https://github.com/prof-sd1/prof-sd1/issues/new?title=move%3AB1) | [B2](https://github.com/prof-sd1/prof-sd1/issues/new?title=move%3AB2) | [B3](https://github.com/prof-sd1/prof-sd1/issues/new?title=move%3AB3) | [C1](https://github.com/prof-sd1/prof-sd1/issues/new?title=move%3AC1) | [C2](https://github.com/prof-sd1/prof-sd1/issues/new?title=move%3AC2) | [C3](https://github.com/prof-sd1/prof-sd1/issues/new?title=move%3AC3)
-
-### Leaderboard
-
-No completed games yet.
-
-Turns recorded: 1.
-
-### Recent turns
-
-- prof-sd1: A1 (accepted; prof-sd1 placed X at A1.)
-<!-- GAME_END -->
-
-</details>
